@@ -1,0 +1,4 @@
+row_id,supplier,notes
+1,Demo Loom,Exampleland; linen bags; MOQ 100; 15 days; sample yes; ocean; demo claim ISO; example.com/a
+2,Demo Stitch,Exampleland; linen bags; MOQ unspecified; 20 days; sample yes; air; no claim; example.com/b
+3,Demo Pack,Exampleland; canvas bags; MOQ 200; 30 days; sample unknown; ocean; no claim; example.com/c

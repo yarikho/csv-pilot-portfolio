@@ -1,0 +1,4 @@
+row_id,action,reason
+1,normalized,20.00 divided by pack quantity 2
+2,normalized,Per-item USD price
+3,flagged,Exclude from lowest in-stock offer

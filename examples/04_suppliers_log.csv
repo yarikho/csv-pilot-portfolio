@@ -1,0 +1,4 @@
+row_id,action,reason
+1,flagged,Certification claim needs validation
+2,flagged,MOQ not stated
+3,flagged,Sample availability not stated; product differs

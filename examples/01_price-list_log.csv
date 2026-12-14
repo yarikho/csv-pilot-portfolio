@@ -1,0 +1,4 @@
+row_id,action,reason
+1,normalized,Uppercased currency
+2,excluded,Identical SKU and terms after normalization
+3,held,Price missing; no guess

@@ -1,0 +1,4 @@
+supplier,country,product,moq_units,lead_days,sample,shipping,certification_claim,demo_source
+Demo Loom,Exampleland,linen bags,100,15,yes,ocean,unverified demo claim,https://example.com/a
+Demo Stitch,Exampleland,linen bags,,20,yes,air,none stated,https://example.com/b
+Demo Pack,Exampleland,canvas bags,200,30,unknown,ocean,none stated,https://example.com/c

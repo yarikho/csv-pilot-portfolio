@@ -1,0 +1,4 @@
+row_id,sku,price,currency
+1,00042,12.50,usd
+2,00042,12.50,USD
+3,00043,,USD

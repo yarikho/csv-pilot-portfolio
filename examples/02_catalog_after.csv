@@ -1,0 +1,4 @@
+sku,parent_sku,title,color,size
+00010,,Acme Tee,,
+00011,00010,Acme Tee,Red,S
+00012,00010,Acme Tee,Red,M

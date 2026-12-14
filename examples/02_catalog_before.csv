@@ -1,0 +1,4 @@
+row_id,id,parent,label
+1,00010,,Acme Tee
+2,00011,00010,Acme Tee / Red / S
+3,00012,00010,Acme Tee / Red / M

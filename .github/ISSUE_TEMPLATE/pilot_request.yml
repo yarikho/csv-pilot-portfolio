@@ -1,0 +1,41 @@
+name: Request a spreadsheet pilot
+description: Describe the work using non-confidential information only.
+title: "[Pilot] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Do not post contact details, credentials, files, screenshots, private links, or real customer data. For a private conversation, use LinkedIn Services (see README)."
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service
+      options: [Price-list cleanup, Import mapping, Price and availability comparison, Supplier shortlist]
+    validations:
+      required: true
+  - type: input
+    id: volume
+    attributes:
+      label: Approximate row or item count
+      placeholder: "100 rows"
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: Source and desired output format
+      placeholder: "CSV to Excel"
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Desired date or flexible
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What needs to be checked?
+      placeholder: "Describe the checks without sharing records."
+    validations:
+      required: true

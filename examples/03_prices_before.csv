@@ -1,0 +1,4 @@
+row_id,offer,price,availability,source
+1,Demo A,USD 20 / 2-pack,yes,https://example.com/demo/a
+2,Demo B,$11 each,in stock,https://example.com/demo/b
+3,Demo C,USD 9.50 each,sold out,https://example.com/demo/c

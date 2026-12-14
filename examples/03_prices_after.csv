@@ -1,0 +1,4 @@
+offer,price_per_unit_usd,in_stock,demo_source,synthetic_checked_date
+Demo A,10.00,true,https://example.com/demo/a,2026-12-14
+Demo B,11.00,true,https://example.com/demo/b,2026-12-14
+Demo C,9.50,false,https://example.com/demo/c,2026-12-14
